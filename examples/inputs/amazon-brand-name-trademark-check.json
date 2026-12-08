@@ -1,0 +1,45 @@
+{
+  "names": [
+    "Spatulix",
+    "Silvora",
+    "Kitchenly"
+  ],
+  "mode": "full",
+  "outputFormat": "standard",
+  "productDescription": "Silicone kitchen utensils and baking mats",
+  "niceClasses": [
+    21
+  ],
+  "trademarkOffices": [
+    "US",
+    "EU"
+  ],
+  "similarity": "standard",
+  "maxConflictsPerName": 10,
+  "tlds": [
+    "com"
+  ],
+  "domainInsights": true,
+  "companyRegistries": [],
+  "filingGuide": true,
+  "suggestAlternatives": 0,
+  "checkDevNames": false,
+  "checkSocial": false,
+  "socialPlatforms": [
+    "x",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook",
+    "linkedin",
+    "threads",
+    "snapchat",
+    "pinterest",
+    "telegram",
+    "twitch",
+    "bluesky",
+    "tumblr",
+    "reddit",
+    "medium"
+  ]
+}

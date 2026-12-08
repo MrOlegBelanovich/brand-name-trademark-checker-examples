@@ -1,0 +1,52 @@
+{
+  "names": [
+    "Tuftedowl",
+    "Zyntavo",
+    "Northstar"
+  ],
+  "mode": "full",
+  "outputFormat": "standard",
+  "productDescription": "Project management software as a service for small teams",
+  "niceClasses": [
+    9,
+    42
+  ],
+  "trademarkOffices": [
+    "US"
+  ],
+  "similarity": "standard",
+  "maxConflictsPerName": 10,
+  "tlds": [
+    "com",
+    "io",
+    "ai",
+    "co",
+    "app"
+  ],
+  "domainInsights": true,
+  "companyRegistries": [
+    "UK",
+    "GLEIF"
+  ],
+  "filingGuide": true,
+  "suggestAlternatives": 3,
+  "checkDevNames": true,
+  "checkSocial": false,
+  "socialPlatforms": [
+    "x",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook",
+    "linkedin",
+    "threads",
+    "snapchat",
+    "pinterest",
+    "telegram",
+    "twitch",
+    "bluesky",
+    "tumblr",
+    "reddit",
+    "medium"
+  ]
+}

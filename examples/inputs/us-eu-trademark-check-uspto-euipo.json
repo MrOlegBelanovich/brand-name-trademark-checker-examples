@@ -1,0 +1,50 @@
+{
+  "names": [
+    "Tuftedowl",
+    "Fernglow",
+    "Aurelia"
+  ],
+  "mode": "full",
+  "outputFormat": "standard",
+  "productDescription": "Natural skincare: face creams, serums and cleansers",
+  "niceClasses": [
+    3
+  ],
+  "trademarkOffices": [
+    "US",
+    "EU"
+  ],
+  "similarity": "standard",
+  "maxConflictsPerName": 10,
+  "tlds": [
+    "com",
+    "co",
+    "eu"
+  ],
+  "domainInsights": true,
+  "companyRegistries": [
+    "UK",
+    "GLEIF"
+  ],
+  "filingGuide": true,
+  "suggestAlternatives": 0,
+  "checkDevNames": true,
+  "checkSocial": false,
+  "socialPlatforms": [
+    "x",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook",
+    "linkedin",
+    "threads",
+    "snapchat",
+    "pinterest",
+    "telegram",
+    "twitch",
+    "bluesky",
+    "tumblr",
+    "reddit",
+    "medium"
+  ]
+}

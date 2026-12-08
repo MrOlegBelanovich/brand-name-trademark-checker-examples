@@ -1,0 +1,41 @@
+{
+  "names": [
+    "Nyxquay",
+    "Stargaze Planner",
+    "Skylantern"
+  ],
+  "mode": "full",
+  "outputFormat": "standard",
+  "productDescription": "Mobile app for amateur astronomers to plan stargazing sessions",
+  "niceClasses": [
+    9,
+    42
+  ],
+  "trademarkOffices": [
+    "US"
+  ],
+  "similarity": "standard",
+  "maxConflictsPerName": 10,
+  "tlds": [
+    "com",
+    "app",
+    "io",
+    "ai"
+  ],
+  "domainInsights": true,
+  "companyRegistries": [
+    "UK",
+    "GLEIF"
+  ],
+  "filingGuide": true,
+  "suggestAlternatives": 0,
+  "checkDevNames": true,
+  "checkSocial": true,
+  "socialPlatforms": [
+    "x",
+    "tiktok",
+    "youtube",
+    "threads",
+    "bluesky"
+  ]
+}

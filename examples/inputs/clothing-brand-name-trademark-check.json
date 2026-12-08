@@ -1,0 +1,46 @@
+{
+  "names": [
+    "Mossfennel",
+    "Wildhaven",
+    "Ember & Oak"
+  ],
+  "mode": "full",
+  "outputFormat": "standard",
+  "productDescription": "Streetwear clothing: T-shirts, hoodies, jackets and caps",
+  "niceClasses": [
+    25
+  ],
+  "trademarkOffices": [
+    "US"
+  ],
+  "similarity": "standard",
+  "maxConflictsPerName": 10,
+  "tlds": [
+    "com",
+    "co",
+    "store"
+  ],
+  "domainInsights": true,
+  "companyRegistries": [],
+  "filingGuide": true,
+  "suggestAlternatives": 0,
+  "checkDevNames": true,
+  "checkSocial": false,
+  "socialPlatforms": [
+    "x",
+    "instagram",
+    "tiktok",
+    "youtube",
+    "facebook",
+    "linkedin",
+    "threads",
+    "snapchat",
+    "pinterest",
+    "telegram",
+    "twitch",
+    "bluesky",
+    "tumblr",
+    "reddit",
+    "medium"
+  ]
+}
