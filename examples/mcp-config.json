@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "brand-name-checker": {
-      "url": "https://mcp.apify.com/?actors=wh_kong/brand-name-trademark-checker",
+      "url": "https://mcp.apify.com/?tools=wh_kong/brand-name-trademark-checker",
       "headers": { "Authorization": "Bearer YOUR_APIFY_TOKEN" }
     }
   }
