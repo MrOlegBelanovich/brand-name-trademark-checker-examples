@@ -1,4 +1,4 @@
-# Brand Name & Trademark Checker — examples
+# Brand Name & Trademark Checker: examples
 
 Ready-to-run examples for the [Brand Name & Trademark Checker](https://apify.com/wh_kong/brand-name-trademark-checker) on Apify: check whether a brand name is taken as a US trademark (USPTO: identical, look-alike, sound-alike and near spellings), an EU trademark (EUIPO), a well-known brand, a domain, a UK or global company (Companies House, GLEIF) or a social handle, and get a plain-English verdict with a 0–100 risk score.
 
